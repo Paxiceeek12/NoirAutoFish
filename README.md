@@ -1,0 +1,2 @@
+# NoirAutoFish
+Auto Fishing project
