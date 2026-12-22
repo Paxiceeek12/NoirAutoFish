@@ -1,0 +1,26 @@
+--[[
+    NoirAutoFish
+    Main Controller
+    Version: 1.0
+]]
+
+local AutoFish = {}
+
+AutoFish.Settings = {
+    Enabled = false,
+    AutoCast = true,
+    AutoShake = true,
+    AutoCatch = true
+}
+
+function AutoFish:Start()
+    self.Settings.Enabled = true
+    print("[NoirAutoFish] Started!")
+end
+
+function AutoFish:Stop()
+    self.Settings.Enabled = false
+    print("[NoirAutoFish] Stopped!")
+end
+
+return AutoFish
